@@ -6,3 +6,9 @@
         font-display: swap;
     }
         
+    * {
+        margin: 0;
+        color: var(--secondary-color);
+        font-family: "Bricolage Grotesque", system-ui, sans-serif;
+    }
+
