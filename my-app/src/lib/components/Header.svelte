@@ -15,3 +15,56 @@
 </header>
 
 
+<style>
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 1rem;
+        padding: 1.75rem var(--ruimte);
+        position: sticky;
+        top: 0;
+        z-index: 999;
+        background-color: var(--primary-color);
+    }
+
+
+    .logo {
+        font-weight: 800;
+        margin-left: 0.70rem;    }
+
+    nav {
+        display: flex;
+        align-items: center;
+        gap: 2.25rem;
+        font-weight: 500;
+        text-transform: uppercase;
+
+        a {
+            color: var(--secondary-color);
+            text-decoration: none;
+
+            &:hover {
+                text-decoration: underline;
+                text-decoration-thickness: 1px;
+                text-underline-offset: 6px;     
+            }
+        }
+    }
+
+    .knop {
+        background:  #B56B91;
+        color: var(--secondary-color);
+        padding: 0.75rem 1.5rem;
+        border-radius: 50px;
+        border: 1.5px solid  #B56B91;
+        font-weight: 700;
+
+        &:hover {
+            background: transparent;
+            color: var(--secondary-color);
+            text-decoration: none;
+        }
+    }
+</style>
