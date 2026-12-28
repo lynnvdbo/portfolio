@@ -7,3 +7,11 @@
     </svg>
     </a>
 
+    <nav>
+        <a href="/">Home</a>
+        <a href="#projecten">Projecten</a>
+        <a href="mailto:linnbx@gmail.com" class="knop">Contact</a>
+    </nav>
+</header>
+
+
