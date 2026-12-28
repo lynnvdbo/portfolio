@@ -55,3 +55,63 @@
     </div>
 </section>
 
+<style>
+    .hero {
+        position: relative;
+        min-height: 78svh;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        padding: 0 var(--ruimte) 2.5rem;
+    }
+
+    h1 {
+        margin: 0;
+        font-size: clamp(5rem, 16vw, 14rem);
+        line-height: 0.9;
+        letter-spacing: -0.05em;
+        text-transform: uppercase;
+    }
+    .hero-onderkant {
+        display: flex;
+        gap: 1rem 1.5rem;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 2.5rem;
+        padding-top: 1rem;
+        border-top: 1.5px solid var(--secondary-color);
+    }
+
+    .zin {
+        margin: 0;
+        font-family: "Instrument Serif", Georgia, serif;
+        font-style: italic;
+        font-size: clamp(1.5rem, 2.6vw, 2.1rem);
+    }
+
+    .scroll-down {
+        color: var(--accent-color);
+        text-transform: uppercase;
+        font-weight: 700;
+
+        &::after {
+            content: "⭣";
+        }
+    }   
+
+    h2 {
+        font-size: 5rem;
+        padding-left: var(--ruimte);
+    }
+
+    #projecten {
+        padding-top: var(--ruimte);
+    }
+
+    .projecten-overzicht {    
+        display: flex;
+        flex-direction: column;
+        gap: 4rem;
+        padding: 1.75rem var(--ruimte);
+    }
+</style>
