@@ -75,12 +75,11 @@
         justify-content: flex-end;
         padding: 0 var(--ruimte) 2.5rem;
     }
-
     h1 {
         margin: 0;
         font-size: clamp(5rem, 16vw, 14rem);
         line-height: 0.9;
-        letter-spacing: -0.05em;
+        letter-spacing: -0.04em;
         text-transform: uppercase;
     }
     .hero-onderkant {
