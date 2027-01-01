@@ -89,6 +89,15 @@
             font-variation-settings: "wght" 100, "wdth" 100;
         }
     }
+    @media (prefers-reduced-motion: no-preference) {
+        @supports (animation-delay: calc((sibling-index() - 1) * 0.06s)) {
+            h1 span {
+                    transition: font-variation-settings 0.4s ease-in-out;
+                    animation: slide-in 1.1s cubic-bezier(0.2, 0.9, 0.2, 1) backwards;
+                    animation-delay: calc((sibling-index() - 1) * 0.06s);
+            }
+        }
+    }
     .hero-onderkant {
         display: flex;
         gap: 1rem 1.5rem;
