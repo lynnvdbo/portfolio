@@ -103,8 +103,8 @@
             font-variation-settings: "wght" 200, "wdth" 100;
             transform: translateY(30%);
             opacity: 0;
+        }
     }
-}
 
     .hero-onderkant {
         display: flex;
@@ -171,5 +171,5 @@
             transform: perspective(1200px) rotateX(0deg);
             filter: brightness(1);  
         }
-}
+    }
 </style>
