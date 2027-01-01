@@ -98,6 +98,14 @@
             }
         }
     }
+    @keyframes slide-in {
+        from {
+            font-variation-settings: "wght" 200, "wdth" 100;
+            transform: translateY(30%);
+            opacity: 0;
+    }
+}
+
     .hero-onderkant {
         display: flex;
         gap: 1rem 1.5rem;
