@@ -164,9 +164,9 @@
             transform: perspective(1200px) rotateX(-90deg);
             filter: brightness(0.2);
         }
-        /* 60% {
+        60% {
             transform: perspective(1200px) rotateX(12deg);
-        } */
+        }
         to {
             transform: perspective(1200px) rotateX(0deg);
             filter: brightness(1);  
