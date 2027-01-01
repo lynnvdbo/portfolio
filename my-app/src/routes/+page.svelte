@@ -1,4 +1,3 @@
-
 <script>
     import ProjectKaart from '#lib/components/ProjectKaart.svelte';
     import curbs from '#lib/assets/images/coding-the-curbs-mockup.png';
@@ -11,8 +10,17 @@
 </script>
 
 <section class="hero">
+    <h1>
+        {#each letters as line, index}
+            {#each line as letter, i}
+                <span>{ letter === " " ? "\u00A0" : letter} </span>
+            {/each}
 
-    <h1>Lynn van <br> den Bosch</h1>
+            {#if index === 0}
+                <br>
+            {/if}
+        {/each}
+    </h1>
     
     <div class="hero-onderkant">
         <p class="zin">Frontend designer & developer die uw ideeën tot leven brengt.</p>
