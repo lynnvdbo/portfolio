@@ -82,6 +82,13 @@
         letter-spacing: -0.04em;
         text-transform: uppercase;
     }
+    h1 span {
+        display: inline-block;
+        font-variation-settings: "wght" 900, "wdth" 100;
+        &:hover {
+            font-variation-settings: "wght" 100, "wdth" 100;
+        }
+    }
     .hero-onderkant {
         display: flex;
         gap: 1rem 1.5rem;
