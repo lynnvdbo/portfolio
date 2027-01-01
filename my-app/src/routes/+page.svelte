@@ -5,6 +5,8 @@
     import bloemenveld from '#lib/assets/images/bloemenveld-mockup.png';
     import assistdigital from '#lib/assets/images/assit-digital-mockup.png';
     import adconnect from '#lib/assets/images/adconnect-mockup.png';
+
+    const name = ["Lynn van", "den Bosch"];
 </script>
 
 <section class="hero">
