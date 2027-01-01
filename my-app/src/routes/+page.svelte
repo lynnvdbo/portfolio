@@ -140,4 +140,14 @@
         gap: 4rem;
         padding: 1.75rem var(--ruimte);
     }
-</style>
+
+    @media (prefers-reduced-motion: no-preference) {
+        @supports (animation-timeline: view()) {
+            .projecten-overzicht :global(img) {
+                transform-origin: top center;
+                animation: flap-open ease-out both;
+                animation-timeline: view();
+                animation-range: entry 0% cover 45%;
+            }
+        }
+    }
