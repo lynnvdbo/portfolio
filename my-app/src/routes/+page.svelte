@@ -7,6 +7,7 @@
     import adconnect from '#lib/assets/images/adconnect-mockup.png';
 
     const name = ["Lynn van", "den Bosch"];
+    const letters = name.map(line => line.split(""));
 </script>
 
 <section class="hero">
